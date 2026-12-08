@@ -1,6 +1,6 @@
 ---
-name: claude-gtm
-description: Accompagne quelqu'un qui ouvre Claude Code pour la première fois et pose avec lui la base de son orchestrateur GTM — un dossier de travail, ses propres outils branchés en MCP, guidés clic par clic (base de données, envoi, puis notetaker et CRM s'il en a), son CLAUDE.md, son TAM, sa skill de style et sa première campagne, prête à relire. Déclencher quand l'utilisateur dit « lance claude-gtm », « reprends claude-gtm », « installe mon orchestrateur GTM », ou vient d'installer cette skill.
+name: setup-claude-code-gtm
+description: Accompagne quelqu'un qui ouvre Claude Code pour la première fois et pose avec lui la base de son orchestrateur GTM — un dossier de travail, ses propres outils branchés en MCP, guidés clic par clic (base de données, envoi, puis notetaker et CRM s'il en a), son CLAUDE.md, son TAM, sa skill de style et sa première campagne, prête à relire. Déclencher quand l'utilisateur dit « lance setup-claude-code-gtm », « reprends l'installation GTM », « installe mon orchestrateur GTM », ou vient d'installer cette skill.
 ---
 
 # Claude GTM · ta première base d'orchestrateur
@@ -171,7 +171,7 @@ Branche tous ses outils d'abord, puis fais **une seule** relance.
    - dans l'application Claude : ouvrir une nouvelle session sur son dossier de travail.
    - Si Claude Code lui demande d'approuver les serveurs du fichier `.mcp.json`, il
      accepte. Si son navigateur s'ouvre pour une autorisation, il clique sur « Autoriser ».
-   - Puis il écrit : **« reprends claude-gtm »**.
+   - Puis il écrit : **« reprends l'installation GTM »**.
 4. Après la relance, teste chaque outil par un vrai appel en lecture, et dis le résultat en
    mots simples (« je vois tes 3 campagnes », « je trouve bien l'entreprise Doctolib »). La
    commande `/mcp` montre aussi l'état de chaque branchement.

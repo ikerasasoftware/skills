@@ -5,4 +5,4 @@ Un dossier par skill, avec son `SKILL.md` dedans.
 
 | Skill | Ce qu'elle fait |
 |---|---|
-| [`claude-gtm`](claude-gtm/SKILL.md) | T'accompagne dans ta première session Claude Code et pose la base de ton orchestrateur GTM : tes outils branchés, ton CLAUDE.md, ton TAM, ta skill de style et ta première campagne, prête à relire. |
+| [`setup-claude-code-gtm`](setup-claude-code-gtm/SKILL.md) | T'accompagne dans ta première session Claude Code et pose la base de ton orchestrateur GTM : tes outils branchés, ton CLAUDE.md, ton TAM, ta skill de style et ta première campagne, prête à relire. |
