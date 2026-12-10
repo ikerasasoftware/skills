@@ -1,6 +1,6 @@
 ---
-name: setup-claude-code-gtm
-description: Accompagne quelqu'un qui ouvre Claude Code pour la première fois et pose avec lui la base de son orchestrateur GTM — un dossier de travail, ses propres outils branchés en MCP, guidés clic par clic (base de données, envoi, puis notetaker et CRM s'il en a), son CLAUDE.md, son TAM, sa skill de style et sa première campagne, prête à relire. Déclencher quand l'utilisateur dit « lance setup-claude-code-gtm », « reprends l'installation GTM », « installe mon orchestrateur GTM », ou vient d'installer cette skill.
+name: iker-setup-claude-code
+description: Accompagne quelqu'un qui ouvre Claude Code pour la première fois et pose avec lui la base de son orchestrateur GTM — un dossier de travail, ses propres outils branchés en MCP, guidés clic par clic (base de données, envoi, puis notetaker et CRM s'il en a), son CLAUDE.md, son TAM, sa skill de style et sa première campagne, prête à relire. Déclencher quand l'utilisateur dit « lance iker-setup-claude-code », « reprends l'installation GTM », « installe mon orchestrateur GTM », ou vient d'installer cette skill.
 ---
 
 # Claude GTM · ta première base d'orchestrateur
